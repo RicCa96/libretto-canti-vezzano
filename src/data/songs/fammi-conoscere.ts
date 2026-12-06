@@ -14,7 +14,7 @@ RIT.
 [Fa]Lampada ai miei [Do]passi [Sib]e' la tua Pa[Do]rola
 [Rem]luce sul [Sib]mio cam[Fa]mi[Do]no.
 [Fa]Ogni [Do]giorno [Sib]la mia volon[Do]tà
-[Rem]trova une [Sibm]guida in [La]Te. [La7]
+[Rem]trova une [Sib]guida in [La]Te. [La7]
 
 RIT.
 [Re]Fammi co[Mim]noscere la [Sol]tua volontà[Re].
